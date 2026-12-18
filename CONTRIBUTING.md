@@ -112,7 +112,7 @@ Enhancement suggestions are tracked as [GitHub issues](https://github.com/JosThe
 include Setup of env, IDE and typical getting started instructions?
 
 -->
-Todo.
+After changing a pack, run `packwiz refresh` inside its folder, then `bun test` from the repo root. The tests check that every pack's index and hashes match the committed files, that every mod's metadata is valid, and that `Scripts/exports.sh` exports the newest pack version. Files the index needs, such as resource pack zips, must be committed (`git add -f`, since `*.zip` is ignored).
 
 ### Improving The Documentation
 Feel free to modify https://github.com/JosTheDude/developer-toolkit/wiki to improve documentation with project info, tutorials, and more! You must follow the Code of Conduct for all wiki contributions and if someone is disrupting the wiki, contact the lead maintainer below.
