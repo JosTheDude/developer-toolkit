@@ -1,0 +1,13 @@
+name = "MaLiLib"
+filename = "malilib-fabric-26.3-0.30.3.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/GcWjdA9I/versions/231JjEDd/malilib-fabric-26.3-0.30.3.jar"
+hash-format = "sha512"
+hash = "0def7164b31101df800011c57a2c97a8fd86c757543b60889d68ae26f28718ba61d6050d33977784bba8dd39d5c1294272822652d8baa9cb72a7aa4d80d03702"
+
+[update]
+[update.modrinth]
+mod-id = "GcWjdA9I"
+version = "231JjEDd"

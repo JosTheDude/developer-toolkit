@@ -1,0 +1,13 @@
+name = "ServerLens"
+filename = "ServerLens_fabric_26.2.x_2.1.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/QeuqDVjP/versions/1hd8A6OR/ServerLens_fabric_26.2.x_2.1.0.jar"
+hash-format = "sha512"
+hash = "e1490189ea19617d003ff1a8b242d2947e1150ffe72cfbafc0d595fcc044327c831f73783f98f1c6e29bba85670ef0250a2ef863c3eae738829662b5db31caa0"
+
+[update]
+[update.modrinth]
+mod-id = "QeuqDVjP"
+version = "1hd8A6OR"

@@ -1,0 +1,13 @@
+name = "Mods Command"
+filename = "mods-command-mc26.3-1.1.17.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/PExmWQV8/versions/S2WtBEgc/mods-command-mc26.3-1.1.17.jar"
+hash-format = "sha512"
+hash = "de8c9c62743653779f5055243faa479bb385a2c0e183416d8c1ab084659947c6b59751b3a6bdd6a7ee8798476f102774735a1c5a4dbb8102dc006a3e9e409638"
+
+[update]
+[update.modrinth]
+mod-id = "PExmWQV8"
+version = "S2WtBEgc"

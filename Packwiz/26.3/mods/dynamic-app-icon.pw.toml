@@ -1,0 +1,13 @@
+name = "Dynamic App Icon"
+filename = "dynamicappicon-26.3-0.2.10.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/PCgMJzJ6/versions/FKMnwvxp/dynamicappicon-26.3-0.2.10.jar"
+hash-format = "sha512"
+hash = "30ed4aa4dbef87a29d13ab4c2b35476f29a67732752d37c932d94ac1381f2a1c4a792e69e5e0abf34002678e8b2c93f2c467e7fb245e05919a2bbee06f4a30a4"
+
+[update]
+[update.modrinth]
+mod-id = "PCgMJzJ6"
+version = "FKMnwvxp"

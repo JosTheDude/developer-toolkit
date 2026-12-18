@@ -1,0 +1,13 @@
+name = "BadOptimizations"
+filename = "BadOptimizations-3.0.2-26.1-4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/g96Z4WVZ/versions/Yvs8Kmgr/BadOptimizations-3.0.2-26.1-4.jar"
+hash-format = "sha512"
+hash = "717e0f5c2ff2cad37a796c08e3907e47ffb0ee936570bab5999a8b24e12c44323d00281c6070c0f363ebcdebd71627549fe80cf148e803669c78626409a30dc0"
+
+[update]
+[update.modrinth]
+mod-id = "g96Z4WVZ"
+version = "Yvs8Kmgr"

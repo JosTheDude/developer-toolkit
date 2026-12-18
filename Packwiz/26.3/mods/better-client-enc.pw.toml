@@ -1,0 +1,13 @@
+name = "Better Client"
+filename = "better_client-11.3.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/uWsLN21d/versions/nIRBmD5c/better_client-11.3.0.jar"
+hash-format = "sha512"
+hash = "c228b03e1f957295c75a87559b40bf17a6e83becf17c95776456bd8fd20003e32d700f38c20b61d7aa105f46586d0c71d971e5c9545d7be0d66fe6af36437568"
+
+[update]
+[update.modrinth]
+mod-id = "uWsLN21d"
+version = "nIRBmD5c"

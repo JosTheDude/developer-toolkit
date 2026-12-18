@@ -1,0 +1,13 @@
+name = "Developer's Toolkit"
+author = "JosTheDude"
+version = "1.6.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "7709846b93a90e137af04cb819b7850ef554006a7a31ad0e759a14990fa5c9e7"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "26.3"

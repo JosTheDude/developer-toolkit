@@ -1,0 +1,678 @@
+hash-format = "sha256"
+
+[[files]]
+file = "config/customclientbrand.json"
+hash = "27701347271d9416c23ac6cc00c8b2fe431658053f77b0bbf18edbac4eb5f6c2"
+
+[[files]]
+file = "config/isxander-main-menu-credits.json"
+hash = "453c26cc617ebacee375e49fd69e28ed49afb9d6ce5f06e79a68836ca6884cb1"
+
+[[files]]
+file = "config/yosbs/config/MyResourcePack/config.json"
+hash = "dedae499d25d9b579f02206568ce434889b408d49ac3b3042f0258036d627422"
+
+[[files]]
+file = "config/yosbs/config/NoChatReports 11.08.54 AM/NCR-Client.json"
+hash = "c00aaa2a7ab2ab2e5db8d8200116d1588b4d1e31682e26d1c663efb3ff55f247"
+
+[[files]]
+file = "config/yosbs/config/NoChatReports 11.08.54 AM/NCR-Common.json"
+hash = "0eaad2630bd70ade719f7810e805810ada25379269ea194e43d3eea30c51dec0"
+
+[[files]]
+file = "config/yosbs/config/NoChatReports 11.08.54 AM/NCR-ServerPreferences.json"
+hash = "df32843b853e0a493ef3a9b1e39276818294353fbb0d833f7f61e77da0f5bca1"
+
+[[files]]
+file = "config/yosbs/config/NoChatReports 11.08.54 AM/README.md"
+hash = "c52b76ccad2bd1063a22c7f6bb9e7c5db6b00fb53a6fd605585972ee0e5fc01f"
+
+[[files]]
+file = "config/yosbs/config/NoChatReports/NCR-Client.json"
+hash = "c00aaa2a7ab2ab2e5db8d8200116d1588b4d1e31682e26d1c663efb3ff55f247"
+
+[[files]]
+file = "config/yosbs/config/NoChatReports/NCR-Common.json"
+hash = "0eaad2630bd70ade719f7810e805810ada25379269ea194e43d3eea30c51dec0"
+
+[[files]]
+file = "config/yosbs/config/NoChatReports/NCR-ServerPreferences.json"
+hash = "df32843b853e0a493ef3a9b1e39276818294353fbb0d833f7f61e77da0f5bca1"
+
+[[files]]
+file = "config/yosbs/config/NoChatReports/README.md"
+hash = "c52b76ccad2bd1063a22c7f6bb9e7c5db6b00fb53a6fd605585972ee0e5fc01f"
+
+[[files]]
+file = "config/yosbs/config/asyncparticles/asyncparticles-mixin.properties"
+hash = "31468ae10daf5af135fe171a76f9f9f5acc3cf3b899a070f414cc70519b4852b"
+
+[[files]]
+file = "config/yosbs/config/badoptimizations 11.08.54 AM.txt"
+hash = "d5313ce971eda67ecda615767ffda9564f6c4c6c5433d7d219b29566f4e34171"
+
+[[files]]
+file = "config/yosbs/config/badoptimizations.txt"
+hash = "d5313ce971eda67ecda615767ffda9564f6c4c6c5433d7d219b29566f4e34171"
+
+[[files]]
+file = "config/yosbs/config/better_client/client.json"
+hash = "7cd54be0dba838aa726232639f669862d6804b01fa8ec58346655accfb5e9d9f"
+
+[[files]]
+file = "config/yosbs/config/betterblockentities.json"
+hash = "55eced06bb09917361cdecc8f0d0c0146395bd28802bdf2f4042220255408ed1"
+
+[[files]]
+file = "config/yosbs/config/betterpingdisplay.json"
+hash = "d9b413555ca6e7add44924c507e5ec5dc8db060f9b04fdfefcd505e61faec0e0"
+
+[[files]]
+file = "config/yosbs/config/c2me 11.08.54 AM.toml"
+hash = "daa661f8f6b6f070f011248329bafd12acc1e6a37fdc27db80a1f459adf1565c"
+
+[[files]]
+file = "config/yosbs/config/c2me.toml"
+hash = "daa661f8f6b6f070f011248329bafd12acc1e6a37fdc27db80a1f459adf1565c"
+
+[[files]]
+file = "config/yosbs/config/clientcommands/config.json"
+hash = "84f0b2411517585a3f9e8fe8567d4cad44276e2173b869f04aed8772707ab885"
+
+[[files]]
+file = "config/yosbs/config/collective.json5"
+hash = "b6243b955bf123f86c947510d9f8f3a4b5f7b8fe3775d834f458d60a3223847f"
+
+[[files]]
+file = "config/yosbs/config/componentviewer-config.json"
+hash = "2ff2c793ee17479329b9c5db1434841f8d66c88d378e7b7aeb7e0e53cd8171fe"
+
+[[files]]
+file = "config/yosbs/config/confirmdisconnect.json"
+hash = "cd4c0ed9161dcc42ed71a78739e68cf6f5c158d46ac6a4dca98b7997dd17fb75"
+
+[[files]]
+file = "config/yosbs/config/cookiejar.json"
+hash = "61c9d69ae8ea3a2bbd5ffa38b3474a2012719197a186b7abeaed87b9d4b61955"
+
+[[files]]
+file = "config/yosbs/config/durabilitytooltip-common.toml"
+hash = "a00d2ddb5ff61267d17392e97800be0b7987d5f02d891f0de5ae1c429988baa6"
+
+[[files]]
+file = "config/yosbs/config/entityculling 11.08.54 AM.json"
+hash = "5d43994865df96874e704b042e15939797861fa43cee243ada65838cf8a89c95"
+
+[[files]]
+file = "config/yosbs/config/entityculling.json"
+hash = "5d43994865df96874e704b042e15939797861fa43cee243ada65838cf8a89c95"
+
+[[files]]
+file = "config/yosbs/config/fabric 11.08.54 AM/indigo-renderer.properties"
+hash = "ec64b198c9e7343e7ff09d0d6fbf5cacef39b7c10c76592c299cbbdd59db2cc8"
+
+[[files]]
+file = "config/yosbs/config/fabric/indigo-renderer.properties"
+hash = "ec64b198c9e7343e7ff09d0d6fbf5cacef39b7c10c76592c299cbbdd59db2cc8"
+
+[[files]]
+file = "config/yosbs/config/ferritecore.mixin 11.08.54 AM.properties"
+hash = "5c39746c2be5b7eabe3cf2fa6b02af9ef80d805bab1c1c5207330a79c7306e4c"
+
+[[files]]
+file = "config/yosbs/config/ferritecore.mixin.properties"
+hash = "5c39746c2be5b7eabe3cf2fa6b02af9ef80d805bab1c1c5207330a79c7306e4c"
+
+[[files]]
+file = "config/yosbs/config/freecam.json5"
+hash = "442d3c73c8d0c64a2445ef0c31b618db0034a2f452bf15751ec337287f34ef0c"
+
+[[files]]
+file = "config/yosbs/config/freelookplusplus.json"
+hash = "9381fdfef3fed54e86136f1e42c9829ee6b87f1c5cf4366a8ead53fc4dd828b3"
+
+[[files]]
+file = "config/yosbs/config/immediatelyfast 11.08.54 AM.json"
+hash = "5eefdbad201a050286f0b1bfceddf496bc237355c458bc920276c0d4cd96e9e7"
+
+[[files]]
+file = "config/yosbs/config/immediatelyfast.json"
+hash = "5eefdbad201a050286f0b1bfceddf496bc237355c458bc920276c0d4cd96e9e7"
+
+[[files]]
+file = "config/yosbs/config/iris 11.08.54 AM.properties"
+hash = "c36e35aa07c43bb1ff1f85d2cca0bcd3f56ef3db5f72d6bbba5a8acd0638680d"
+
+[[files]]
+file = "config/yosbs/config/iris-excluded 11.08.54 AM.json"
+hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
+
+[[files]]
+file = "config/yosbs/config/iris-excluded.json"
+hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
+
+[[files]]
+file = "config/yosbs/config/iris.properties"
+hash = "c36e35aa07c43bb1ff1f85d2cca0bcd3f56ef3db5f72d6bbba5a8acd0638680d"
+
+[[files]]
+file = "config/yosbs/config/lithium 11.08.54 AM.properties"
+hash = "928fdb1e604e394de7389a4b7a7f230fe6863a468e1839bee22d80652ea0d31f"
+
+[[files]]
+file = "config/yosbs/config/lithium.properties"
+hash = "928fdb1e604e394de7389a4b7a7f230fe6863a468e1839bee22d80652ea0d31f"
+
+[[files]]
+file = "config/yosbs/config/malilib.json"
+hash = "33d9f347c14aeaa05b845cb56a9704e979f0aa54c29165827f2980a688f344f6"
+
+[[files]]
+file = "config/yosbs/config/midnightlib.json"
+hash = "9bcdd9f5ae6c9fecc3a0dfee7507bf17c56702f14e40db9cdde90148f1d3b387"
+
+[[files]]
+file = "config/yosbs/config/modernfix-mixins 11.08.54 AM.properties"
+hash = "7396524dd2435cf2e920f6782bffcdaa681a5891f83dc41b51571e05c469df11"
+
+[[files]]
+file = "config/yosbs/config/modernfix-mixins.properties"
+hash = "7396524dd2435cf2e920f6782bffcdaa681a5891f83dc41b51571e05c469df11"
+
+[[files]]
+file = "config/yosbs/config/modmenu 11.08.54 AM.json"
+hash = "16d20c40cc6c114faff5493b561873fe160a65047720bc19fb3a3dd64aa67f3b"
+
+[[files]]
+file = "config/yosbs/config/modmenu.json"
+hash = "16d20c40cc6c114faff5493b561873fe160a65047720bc19fb3a3dd64aa67f3b"
+
+[[files]]
+file = "config/yosbs/config/mods-command.conf"
+hash = "2edde6c47965afca9959f0fd2ee188d4ff96756cba5bbed37e9e21d055350108"
+
+[[files]]
+file = "config/yosbs/config/moreculling 11.08.54 AM.toml"
+hash = "e107843f120a9ed64cd27f1a012edad7746f1680d3b427e80f20cd301eaebd70"
+
+[[files]]
+file = "config/yosbs/config/moreculling.toml"
+hash = "e107843f120a9ed64cd27f1a012edad7746f1680d3b427e80f20cd301eaebd70"
+
+[[files]]
+file = "config/yosbs/config/nbt_ac.txt"
+hash = "3cda753b92b96a26e439364f537fbeb9342e2328d5e8b4d9e2d4df162b719884"
+
+[[files]]
+file = "config/yosbs/config/no-command-confirm.json"
+hash = "deadb93ca1255679dd13ee4f00e3a9169aeb79fbfbf0a7411767333ae9b78db8"
+
+[[files]]
+file = "config/yosbs/config/one-click-join"
+hash = "90c5b9987749331cec298d218793f2d492d21cb32f24ca9dd3dd4aadd3807fef"
+
+[[files]]
+file = "config/yosbs/config/peek 11.08.54 AM/peek.properties"
+hash = "bedb645022aa4fd353f820bf8ca713525a9e3f1add25f512e0ac215ef467aa40"
+
+[[files]]
+file = "config/yosbs/config/peek/peek.properties"
+hash = "bedb645022aa4fd353f820bf8ca713525a9e3f1add25f512e0ac215ef467aa40"
+
+[[files]]
+file = "config/yosbs/config/resourcify.json"
+hash = "e58371e7d636e557efde9fecf278417fd1b5290f025fe79564bc57030eca1566"
+
+[[files]]
+file = "config/yosbs/config/simplewaypoints/config.json"
+hash = "2a854627ed0fe2f11660616425b072da440fa93f1e2d0ae80d0e49e648f27d10"
+
+[[files]]
+file = "config/yosbs/config/sodium-fingerprint 11.08.54 AM.json"
+hash = "1a32516f333815baad4e04d0c39827ae614698c1f28399636d9a23b72484ff98"
+
+[[files]]
+file = "config/yosbs/config/sodium-fingerprint.json"
+hash = "1a32516f333815baad4e04d0c39827ae614698c1f28399636d9a23b72484ff98"
+
+[[files]]
+file = "config/yosbs/config/sodium-mixins 11.08.54 AM.properties"
+hash = "b627c4456e6fa0bc4b5f85e2f1cd949faedae3cb9afdaf2a5f52e6f3b6ae1f01"
+
+[[files]]
+file = "config/yosbs/config/sodium-mixins.properties"
+hash = "b627c4456e6fa0bc4b5f85e2f1cd949faedae3cb9afdaf2a5f52e6f3b6ae1f01"
+
+[[files]]
+file = "config/yosbs/config/sodium-options 11.08.54 AM.json"
+hash = "32bd63be3f04504e8709a52c5da180cb049eefe546599135d5f99608ef25507d"
+
+[[files]]
+file = "config/yosbs/config/sodium-options.json"
+hash = "32bd63be3f04504e8709a52c5da180cb049eefe546599135d5f99608ef25507d"
+
+[[files]]
+file = "config/yosbs/config/spark/tmp-client/about.txt"
+hash = "8057ccf4540ea269b0fc332225859f44d8f3a55d891fa2e7a3447b6202658d2a"
+
+[[files]]
+file = "config/yosbs/config/symbol-chat.json"
+hash = "252fe12f415c1fe93c5f9233186ab85080eb78a84208a1629e3094e466111b4d"
+
+[[files]]
+file = "config/yosbs/config/threadtweak 11.08.54 AM.json"
+hash = "e84dcf27cddd9ea0f40cedd45c113c1d7c48d6ff35f8013aab2d6978f2759b80"
+
+[[files]]
+file = "config/yosbs/config/threadtweak.json"
+hash = "e84dcf27cddd9ea0f40cedd45c113c1d7c48d6ff35f8013aab2d6978f2759b80"
+
+[[files]]
+file = "config/yosbs/config/tooltipscroll.json"
+hash = "588f22a2c733164d3d2042e795240a016f33a142a86895b2b1c1859cab08c6e5"
+
+[[files]]
+file = "config/yosbs/config/tputils.json"
+hash = "8365fe82386d59e13adde1c2c3dfc8fcb708aae2a68f9c1ec8b66383db25c0c7"
+
+[[files]]
+file = "config/yosbs/config/tweakeroo.json"
+hash = "38abf177d116515fedb713c1777621b6389523d3b4da6e092f20714c9fb2a211"
+
+[[files]]
+file = "config/yosbs/config/viafabricplus/accounts.json"
+hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+
+[[files]]
+file = "config/yosbs/config/viafabricplus/settings.json"
+hash = "f536fefde166510972a10e2ccde9636a4ebd725813f2be89ed04c7f7fdc032f6"
+
+[[files]]
+file = "config/yosbs/config/viafabricplus/viaaprilfools.yml"
+hash = "44c3afa2f8138aae145e5ab9554cc75be3a7cbf19afee31ce233fc9eb4e08993"
+
+[[files]]
+file = "config/yosbs/config/viafabricplus/viabackwards.yml"
+hash = "be5d82bfa2c3c67b03a794f7318d2dd28f4c22522c8425ab8e4ea30e8206ba28"
+
+[[files]]
+file = "config/yosbs/config/viafabricplus/viabedrock.yml"
+hash = "faa2318294e9ae0ded2d836be486c2ffb184f7831d6c2594c501a6b5779369d4"
+
+[[files]]
+file = "config/yosbs/config/viafabricplus/viabedrock/blob_cache/data.bdbd"
+hash = "8855508aade16ec573d21e6a485dfd0a7624085c1a14b5ecdd6485de0c6839a4"
+
+[[files]]
+file = "config/yosbs/config/viafabricplus/viabedrock/blob_cache/index.bdbi"
+hash = "75aa85525f796be89ab09fd64378b7d21a3cb487c999b2dfe6fb232b7cab2dd3"
+
+[[files]]
+file = "config/yosbs/config/viafabricplus/vialegacy.yml"
+hash = "3c8e3c8cc81284f56e9e7e1209dc6a4eabdedcb15beffcf0830fbf4f5946acd3"
+
+[[files]]
+file = "config/yosbs/config/viafabricplus/viaversion.yml"
+hash = "498fe4b17350ef50c5921fc25f51901d6dd361f9988f553bf9c5403849832428"
+
+[[files]]
+file = "config/yosbs/config/vmp 11.08.54 AM.properties"
+hash = "24c457f0b7ca01be39b9a0df5423e970095c03062dd5b2f9ab145eed691dad21"
+
+[[files]]
+file = "config/yosbs/config/vmp.properties"
+hash = "24c457f0b7ca01be39b9a0df5423e970095c03062dd5b2f9ab145eed691dad21"
+
+[[files]]
+file = "config/yosbs/config/voicechat 11.08.54 AM/category-volumes.properties"
+hash = "3747c48bcb3a60834f88f056ee9b3a025153b11f6ca88652b4bddebb77cea009"
+
+[[files]]
+file = "config/yosbs/config/voicechat 11.08.54 AM/player-volumes.properties"
+hash = "cd385ca1eeda4df612631e2713cc6d503793157ef8bd5518d736429e6c1ae474"
+
+[[files]]
+file = "config/yosbs/config/voicechat 11.08.54 AM/translations.properties"
+hash = "b258a94a5ed60fbf93b66c452c3d6e36b044f630741f90e5b13852a4805b235e"
+
+[[files]]
+file = "config/yosbs/config/voicechat 11.08.54 AM/username-cache.json"
+hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+
+[[files]]
+file = "config/yosbs/config/voicechat 11.08.54 AM/voicechat-client.properties"
+hash = "f8a193410a4e0523894002d135de2e27e7d1fa14033910f59284644f70351628"
+
+[[files]]
+file = "config/yosbs/config/voicechat 11.08.54 AM/voicechat-server.properties"
+hash = "c54d54dab7c56e67b05aba2ac9727f834c62c5b6f5f2cbfa97a11c9099267273"
+
+[[files]]
+file = "config/yosbs/config/voicechat/category-volumes.properties"
+hash = "3747c48bcb3a60834f88f056ee9b3a025153b11f6ca88652b4bddebb77cea009"
+
+[[files]]
+file = "config/yosbs/config/voicechat/player-volumes.properties"
+hash = "cd385ca1eeda4df612631e2713cc6d503793157ef8bd5518d736429e6c1ae474"
+
+[[files]]
+file = "config/yosbs/config/voicechat/translations.properties"
+hash = "b258a94a5ed60fbf93b66c452c3d6e36b044f630741f90e5b13852a4805b235e"
+
+[[files]]
+file = "config/yosbs/config/voicechat/username-cache.json"
+hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+
+[[files]]
+file = "config/yosbs/config/voicechat/voicechat-client.properties"
+hash = "f8a193410a4e0523894002d135de2e27e7d1fa14033910f59284644f70351628"
+
+[[files]]
+file = "config/yosbs/config/voicechat/voicechat-server.properties"
+hash = "c54d54dab7c56e67b05aba2ac9727f834c62c5b6f5f2cbfa97a11c9099267273"
+
+[[files]]
+file = "config/yosbs/config/yacl.json5"
+hash = "121b93764159be6fb7dab523b29a844e2bb78400ce8c48f52135a097e9b0006e"
+
+[[files]]
+file = "config/yosbs/config/yacl.json5 11.08.54 AM"
+hash = "121b93764159be6fb7dab523b29a844e2bb78400ce8c48f52135a097e9b0006e"
+
+[[files]]
+file = "config/yosbs/config/zoomify.json"
+hash = "b3e581c52520478ed00cee66afd8233e9d4155a884078e61e8356b01552e8941"
+
+[[files]]
+file = "config/yosbs/options.txt"
+hash = "5ca44b59ffc8d42e934a028ae4ae6babd7cebf1ac608b0e3e3d8c0fa51e2df89"
+
+[[files]]
+file = "icon.png"
+hash = "56816ccab666d456818506d02e1c0f4acdb748c1a49030aecd9800543e4a2eab"
+
+[[files]]
+file = "mods/adventure-platform-mod.pw.toml"
+hash = "3e61d2a169c51a3c0423a4db0e3d9e802bb21b84ae060ed9c962395c8b59362c"
+metafile = true
+
+[[files]]
+file = "mods/architectury-api.pw.toml"
+hash = "1a23a853305b3f85d9441b3825fe616a92a4b198b059550ff9c6655f48127cc8"
+metafile = true
+
+[[files]]
+file = "mods/badoptimizations.pw.toml"
+hash = "6dfc11687f0e0f28dbda4b13c0f809460f569c20cabd2d6714889d3f5344ec06"
+metafile = true
+
+[[files]]
+file = "mods/better-client-enc.pw.toml"
+hash = "c12a5221a8380acb290e358bc57961f02a6747a8123ea61f432dbcecaf5653df"
+metafile = true
+
+[[files]]
+file = "mods/better-saved-hotbars-forked.pw.toml"
+hash = "e088f25a97811abce067b3deb59480f8c90c6f777d207ede08134d0c9b16a8c2"
+metafile = true
+
+[[files]]
+file = "mods/better-selection.pw.toml"
+hash = "98d3ccfbd4752e9547fade7f47453cda4a9d866ddf28260ae8b16f89ad1589e6"
+metafile = true
+
+[[files]]
+file = "mods/c2me-fabric.pw.toml"
+hash = "21d83b437d13e672c12f4760320c0b487ab8fbc6bd5f5a4a051ef54a44ebea21"
+metafile = true
+
+[[files]]
+file = "mods/camera-enhancements.pw.toml"
+hash = "8c6106d000dc16721a6c7b89c822a0dc6285bb34d3bc8ac3b942a16fd10f314d"
+metafile = true
+
+[[files]]
+file = "mods/clear-waterlavapowdersnow.pw.toml"
+hash = "3f987a2a96a04508664fb16def78a634ca78dac74189d950c93b3f6c70ed20f5"
+metafile = true
+
+[[files]]
+file = "mods/client-commands.pw.toml"
+hash = "d2e10e1a51db39965ad4f723305e797c03dac1eadb0c281343573248672fb41d"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "83e0dd998deba82a665b4a49ed93f144cc2615d10489ce0b2ed75c96040de4f6"
+metafile = true
+
+[[files]]
+file = "mods/collective.pw.toml"
+hash = "f9f99099bcc7645522f9ad5ec9a59f10316ab0693f52d32849b7f5bc5cfbef35"
+metafile = true
+
+[[files]]
+file = "mods/component-viewer.pw.toml"
+hash = "a106fb98a5d6c881c427aa858fe92c086db84207841aadb026f5ee2298384e64"
+metafile = true
+
+[[files]]
+file = "mods/confirm-disconnect.pw.toml"
+hash = "783945a53d90d88096b6d1320b775163f2699754011adbc1a6c50cc1c080130c"
+metafile = true
+
+[[files]]
+file = "mods/controlling.pw.toml"
+hash = "2fa46b8df6c6de59e8d793d1f3fe6de20f590ad8711b826a2a981680bc9aceb3"
+metafile = true
+
+[[files]]
+file = "mods/cookiejar.pw.toml"
+hash = "b7f21fdc122be94fda27ba7e967d20e718c3b2815417fc5b52b62018c12e626d"
+metafile = true
+
+[[files]]
+file = "mods/custom-client-brand.pw.toml"
+hash = "b1cbd8b2cbd1f18501fa6340f42ace27155c032276b9c23fff01cd74b3eca367"
+metafile = true
+
+[[files]]
+file = "mods/dynamic-app-icon.pw.toml"
+hash = "5ef8650d22c76d4612c2eb62cd8f294fa70dd48cfd00387a010c430cd6810522"
+metafile = true
+
+[[files]]
+file = "mods/entityculling.pw.toml"
+hash = "776163886f16a283c807b51dc8be1a544c90a4c7eec92a4cc435db71f339a5eb"
+metafile = true
+
+[[files]]
+file = "mods/fabric-api.pw.toml"
+hash = "885cef171cd554df294b04f3076575912e2e13724e0cc25f2b914240e1198a33"
+metafile = true
+
+[[files]]
+file = "mods/fabric-language-kotlin.pw.toml"
+hash = "df3067d110b603115321ce67f9839cdbd9d7105551215b8e354f8d058fa8511d"
+metafile = true
+
+[[files]]
+file = "mods/fast-ip-ping.pw.toml"
+hash = "14908dba74e93028304dc046d53e92841cfc08afec2d3f598eb2206f0c02e48d"
+metafile = true
+
+[[files]]
+file = "mods/ferrite-core.pw.toml"
+hash = "069d81cab53c0141459ad4d70bcf3e10f17652f24cc62d3b4a0fc2cd2b700871"
+metafile = true
+
+[[files]]
+file = "mods/freecam.pw.toml"
+hash = "12f06ccad4f7f13594c4ad0616c19cab1175673b1286b14759f726fb956fca53"
+metafile = true
+
+[[files]]
+file = "mods/immediatelyfast.pw.toml"
+hash = "640dda7b799a6ac12a7c78878faf1cfcaa5c8bd1bff5135a245c1bb1a968ca44"
+metafile = true
+
+[[files]]
+file = "mods/iris.pw.toml"
+hash = "6577d3d37ef8fe58587cb9e79216e2c2b6ffb0b8d78e09ee36d1271e7c97984c"
+metafile = true
+
+[[files]]
+file = "mods/lithium.pw.toml"
+hash = "e261f22c7f691acd2d361877e7142f71060d14f3d4cac4110940137c20ce997a"
+metafile = true
+
+[[files]]
+file = "mods/malilib.pw.toml"
+hash = "4bc1401ec00b426192f914b07ffacef5ea6c466da7c9a8520aa9820cc5a517db"
+metafile = true
+
+[[files]]
+file = "mods/modernfix-mvus.pw.toml"
+hash = "f68c04f2c9e9b86df2d9179e2a394b6e3974cf666aec7daa533c352f725c7042"
+metafile = true
+
+[[files]]
+file = "mods/modmenu.pw.toml"
+hash = "96af9f932b4186b74202536db0b44e96f77acf71f328a453bb1d6e7cea1c21b4"
+metafile = true
+
+[[files]]
+file = "mods/mods-command.pw.toml"
+hash = "e38d4ceb434f32bff4162b2f5d8e0bf5ccbdbde2d45738641faf0f6b6bd8fd0f"
+metafile = true
+
+[[files]]
+file = "mods/moreculling.pw.toml"
+hash = "b02c935ed3d808fb6bc3a89acb8ebe261ed175b86b2542d88d8b2c19240fc2f8"
+metafile = true
+
+[[files]]
+file = "mods/my-resource-pack.pw.toml"
+hash = "03451571d551cabdedc1a1e6c00d39f5f8ddabd74c621b0abd66a108fc954729"
+metafile = true
+
+[[files]]
+file = "mods/nbt-autocomplete.pw.toml"
+hash = "b2d8bcb75929e46833ed2b60142f166c460dba513d96eefa8e82ff0b2ed56c80"
+metafile = true
+
+[[files]]
+file = "mods/nocc.pw.toml"
+hash = "0af74f37cd6e4b9655b0f41000b4d55b98fd75a0bb6c4206ab916799259ad9d6"
+metafile = true
+
+[[files]]
+file = "mods/ok-zoomer.pw.toml"
+hash = "0e1161765cbd4626b6d53f69860daf39196f30763246f0072d4af162524c94a4"
+metafile = true
+
+[[files]]
+file = "mods/peek.pw.toml"
+hash = "3fdbaf64d46f2c1a3362ecbdfa4837494feb8d4848f440636f591ed566cfbdff"
+metafile = true
+
+[[files]]
+file = "mods/persistent-inventory-search.pw.toml"
+hash = "bd4a90ab296c9ce03ff1a69639bb5f8fab69c7105e6124b2da3763aa50007c38"
+metafile = true
+
+[[files]]
+file = "mods/placeholder-api.pw.toml"
+hash = "4d3d2ad41a037af6f78e2a6c2908c4098bb0b5c03ad0d2711a0c0c6df5e7a172"
+metafile = true
+
+[[files]]
+file = "mods/resourcify.pw.toml"
+hash = "d85353466755e2eafac3512eacf4676ed78e58a5bdc235f7de585e139fab0672"
+metafile = true
+
+[[files]]
+file = "mods/scalablelux.pw.toml"
+hash = "d8933d8214355ceb7022346c2fd97e08b2669271c9f8d4bc095f93426ceef4f7"
+metafile = true
+
+[[files]]
+file = "mods/scribble.pw.toml"
+hash = "2366e2933c3f3000b738378160f3219f34e9dcd8e7b1df365e4ebc90e0fb2895"
+metafile = true
+
+[[files]]
+file = "mods/searchables.pw.toml"
+hash = "91f6defb56c64900bd1ad69147acf1c151b5b372b3ec405933d92ef9308617ae"
+metafile = true
+
+[[files]]
+file = "mods/serverlens.pw.toml"
+hash = "e6bb57a13401d585b082967e770b2abddce9962f22ccfd2fa0bee9a3bad8c38c"
+metafile = true
+
+[[files]]
+file = "mods/show-operator-tab.pw.toml"
+hash = "6ee9ebabdb41bbe6086621a00beb705fc0e634ca78e81fb367fb403aebadd388"
+metafile = true
+
+[[files]]
+file = "mods/simple-voice-chat.pw.toml"
+hash = "7afcf5614a586c30d89923ee14be0b00ad3ab1ca5c29a024f585576850f9b1bb"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "9d08adfca3cc3b396cf3492b07f83e01b4eeb704081d5b46904a64e0da80165d"
+metafile = true
+
+[[files]]
+file = "mods/spark.pw.toml"
+hash = "2c215241bffdedfaddc0ec02dd70be02010d5663b1a240e0dfb58fb1a5e1a0a5"
+metafile = true
+
+[[files]]
+file = "mods/supermartijn642s-config-lib.pw.toml"
+hash = "30520ec5c59d3dca148a45ffe1e59f2795255b6950bf841f5e56fb836fd196b5"
+metafile = true
+
+[[files]]
+file = "mods/symbol-chat.pw.toml"
+hash = "ca93d625cb3146bbc0b3b63faa575cedd24d6875e06757d1ac859516f631d533"
+metafile = true
+
+[[files]]
+file = "mods/tooltip-scroll.pw.toml"
+hash = "fcfb7571f0d342d13e3022b4af98b67a33e220df12b93b3cf1e9021382997d47"
+metafile = true
+
+[[files]]
+file = "mods/tweakeroo.pw.toml"
+hash = "2b098a05f9fc1b9c4ca2eb2ab4488cc76a8214f94ec37792e2a1cb05fa26377c"
+metafile = true
+
+[[files]]
+file = "mods/viafabricplus.pw.toml"
+hash = "22962ce237d2ff8b1d28530e711e2e1db23002fcbbb5d031267f42407ad863d2"
+metafile = true
+
+[[files]]
+file = "mods/vmp-fabric.pw.toml"
+hash = "d9d97625ca8e65c474f373012b72c02dc6b8bce909d5acc91561bc4e3d0cb705"
+metafile = true
+
+[[files]]
+file = "mods/worldedit.pw.toml"
+hash = "691f157c8a6e848a1bc41caf13897097dd7c4b618455716eea159e26ed527fa7"
+metafile = true
+
+[[files]]
+file = "mods/yacl.pw.toml"
+hash = "b8cf7111acc042453d826d6fa7725813ac32b65e7b1d026741323387023159a6"
+metafile = true
+
+[[files]]
+file = "mods/yosbs.pw.toml"
+hash = "541b08e4ba7a6e1b3076ed774f80aa6adc6e87a9e745d46a8cb2aac0e9e5e570"
+metafile = true

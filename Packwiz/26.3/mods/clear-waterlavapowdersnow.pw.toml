@@ -1,0 +1,13 @@
+name = "Clear Water/Lava/PowderSnow"
+filename = "ClearWaterLava-Fabric-26.3.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/UFRJve4V/versions/SyWPkDxP/ClearWaterLava-Fabric-26.3.jar"
+hash-format = "sha512"
+hash = "23e551ea00486441bea4e379d0ca54a184eacb2cde56768ed23d7cd3a475f8c3d921430eefed52c6ca667cb679374ba1ecb281cef2d485c5daa23b064fe9ebba"
+
+[update]
+[update.modrinth]
+mod-id = "UFRJve4V"
+version = "SyWPkDxP"

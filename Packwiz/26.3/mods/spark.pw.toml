@@ -1,0 +1,13 @@
+name = "spark"
+filename = "spark-1.10.199-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/l6YH9Als/versions/9no1HuPN/spark-1.10.199-fabric.jar"
+hash-format = "sha512"
+hash = "fbef8982187aa4d94f1a06a80839f4ce6ee0a332bfe19caa78ccc4131e775f8b1ce94364eacec01e0f4106ba1043bbc5879a37f75e7da89a9d63ee16b87572bc"
+
+[update]
+[update.modrinth]
+mod-id = "l6YH9Als"
+version = "9no1HuPN"

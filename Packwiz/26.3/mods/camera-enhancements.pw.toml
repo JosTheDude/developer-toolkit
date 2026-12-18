@@ -1,0 +1,13 @@
+name = "Camera Enhancements"
+filename = "CameraEnhancements-0.2.18.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/iPcmjKj7/versions/MSSGTRFg/CameraEnhancements-0.2.18.jar"
+hash-format = "sha512"
+hash = "fdee7df38f676d730f8bcc774aa434bbc05a851e0e83aaa8992b3035ad11aa8eb6afe57db0549d6f690ba91969a0cf5e2280ae8e8b0675f510eba8a6d4cbcecd"
+
+[update]
+[update.modrinth]
+mod-id = "iPcmjKj7"
+version = "MSSGTRFg"

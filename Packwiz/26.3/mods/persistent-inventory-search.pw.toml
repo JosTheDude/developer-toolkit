@@ -1,0 +1,13 @@
+name = "Persistent Inventory Search"
+filename = "persistentinventorysearch-26.3.0-3.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/KYSUUp57/versions/64mUgD1n/persistentinventorysearch-26.3.0-3.0.jar"
+hash-format = "sha512"
+hash = "eb6ba5b067ca141e9ba2b73abc44c3a9c5c8739068373a0cd764dd5ca48f13d09250da788af8797f9559f35fd50c4a07cf8deb94c923ac1c7a4a93c2899e7442"
+
+[update]
+[update.modrinth]
+mod-id = "KYSUUp57"
+version = "64mUgD1n"

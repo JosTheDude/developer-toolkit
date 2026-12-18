@@ -1,0 +1,13 @@
+name = "Confirm Disconnect"
+filename = "confirmdisconnect-1.1.10+26.3-fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/qyu2y7wG/versions/Y7dH9YN1/confirmdisconnect-1.1.10%2B26.3-fabric.jar"
+hash-format = "sha512"
+hash = "3f2c3c1749ef9e02177c078abfde921aa52dccfc682558571717bcedc822595138448973464ad4694cc1cde79a45cdad97348ae9775d5d2d8677521dd9b263cd"
+
+[update]
+[update.modrinth]
+mod-id = "qyu2y7wG"
+version = "Y7dH9YN1"
